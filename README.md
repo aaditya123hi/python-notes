@@ -1,0 +1,18 @@
+Hi, I'm Aaditya Mishra 👋
+
+I'm a student who enjoys problem solving and building web apps.
+
+🧠 Practicing DSA and competitive programming in C++
+🐍 Learning Python
+☕ Studying Java in my coursework
+🚀 Projects
+Project	What it is	Tech
+Phoenix-AI	Physiotherapy rehab web app with real-time pose tracking	React, Vite, FastAPI, Supabase, MediaPipe
+Jan-Setu AI	Citizen-service prototype for MPOnline Hackathon 2026 (Team NovaMind)	Next.js, TypeScript, Tailwind
+EventFlow (in progress)	Event management app: registration, judging, certificates	UI/UX design stage
+📚 Learning in public
+DSA: my solutions in C++
+python-notes: notes while learning Python
+🛠️ Tools
+
+C++ · Python · Java · React · FastAPI · Git
