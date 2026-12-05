@@ -15,18 +15,17 @@ for key, value in menu.items():
 print("-----------MENU-----------")
 
 while True:
-    food = input("select an item (q to quit): ")
+    food = input("select an item (q to quit): ").lower()
     if food == "q":
         break
-    elif food in menu:
+    elif menu.get(food) is not None:
         cart.append(food)
-        total += menu[food]
-        print(f"{food} added to cart")
-    else:
-        print("Invalid input")
+print(cart)
 
-print("-----------CART-----------")
-for item in cart:
-    print(item, end=" ")
+print("-----------YOUR ORDER-----------")
+for food in cart:
+    total += menu.get(food)
+    print(food,end=" ")
+
 print()
-print(f"Total: ${total:.2f}")
+print(f"Total is: ${total:.2f}")
